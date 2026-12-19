@@ -7,7 +7,7 @@ lang: es
 
 **Vigente desde:** 29 de noviembre de 2026  
 **Responsable:** Javier Cancela, Montevideo, Uruguay.  
-**Contacto:** javier.cancela@icloud.com
+**Contacto:** Javiervarela2165@gmail.com
 
 Esta política explica qué pasa con tu información cuando jugás ÓRBITA en iPhone, iPad o Android. En pocas palabras: **no recolectamos ningún dato tuyo**. No hay cuentas, no hay anuncios, no hay rastreo y no tenemos servidores que reciban información del juego.
 
@@ -61,7 +61,7 @@ No vendemos, alquilamos, compartimos ni transferimos datos personales, porque no
 
 La ley uruguaya de Protección de Datos Personales (Ley n.º 18.331), y en su caso otras normas como el Reglamento General de Protección de Datos europeo, te dan derechos de acceso, rectificación, actualización, supresión y oposición. Como no guardamos datos tuyos en ningún servidor, no tenemos información que entregarte, corregir o borrar. Todo lo que el juego guarda está en tu dispositivo y lo controlás vos: para borrarlo, desinstalá la app o, en Android, usa *Ajustes → Apps → ÓRBITA → Almacenamiento → Borrar datos*.
 
-Si tenés dudas, escribinos a javier.cancela@icloud.com. En Uruguay también podés acudir a la Unidad Reguladora y de Control de Datos Personales (URCDP).
+Si tenés dudas, escribinos a Javiervarela2165@gmail.com. En Uruguay también podés acudir a la Unidad Reguladora y de Control de Datos Personales (URCDP).
 
 ## 9. Cambios en esta política
 
@@ -70,5 +70,5 @@ Si alguna vez el juego cambia su forma de manejar la información (por ejemplo, 
 ## 10. Contacto
 
 Javier Cancela  
-javier.cancela@icloud.com  
+Javiervarela2165@gmail.com  
 Montevideo, Uruguay
